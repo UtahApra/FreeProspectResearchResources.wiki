@@ -1,1 +1,1 @@
-https://github.com/analyst-greg/FreeProspectResearchResources.wiki.git
+https://github.com/analyst-greg/FreeProspectResearchResources/wiki
